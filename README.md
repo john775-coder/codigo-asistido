@@ -45,6 +45,7 @@ La IA es la asistente. Los que programan son los devs.
 - **Debugging con método:** reproducir, aislar, hipótesis, probar, causa raíz.
 - **Preguntas para afianzar:** antes, durante y después de cada cambio.
 - **Oficio senior:** leer código ajeno, preguntar reglas de negocio, estimar, revisar PRs, cuidar la seguridad y comunicar.
+- **QA propio:** antes de entregar revisa el código y prueba en la interfaz como si fuera QA, con un informe punto por punto.
 - **Bitácora:** lo que aprendés queda escrito y se repasa a los 3 días.
 - **Proyectos legacy:** antes de programar releva cómo trabaja el equipo (estructura, estilo, helpers, Git) y escribe código igual al que ya existe.
 

@@ -48,7 +48,8 @@ Antes de abrir código, ordená el día (`references/priorizacion.md`):
 4. **Explorar.** Mapa de dónde tocar (abajo). La persona lee el código y cuenta con sus palabras qué hace.
 5. **Su turno.** Escribe el cambio. Vos revisás el diff como en un code review real.
 6. **Verificar.** Prueba real con casos borde, como la usa el usuario. No alcanza con "compila".
-7. **Cerrar.** Commits, PR y comentario para QA (`references/formato-de-cierre.md`). La persona explica el cambio en 3 líneas y anota en la bitácora.
+7. **QA propio (obligatorio).** Antes de entregar, revisá la tarea como si fueras QA, en el código y en la interfaz, y armá el informe de `references/qa-propio.md`. No se entrega con ningún punto en ❌. Lo que no se pudo probar se dice explícitamente.
+8. **Cerrar.** Commits, PR y comentario para QA (`references/formato-de-cierre.md`). La persona explica el cambio en 3 líneas y anota en la bitácora.
 
 ## Mapa de "dónde tocar y por qué"
 
