@@ -14,7 +14,7 @@ La IA es la asistente. Los que programan son los devs.
 
 ## Uso rápido
 **Instalación (2 pasos)**
-1. Clonar: `git clone https://github.com/<usuario>/codigo-asistido.git`
+1. Clonar: `git clone https://github.com/john775-coder/codigo-asistido.git`
 2. Enlazar como skill global:
    - Windows (PowerShell como administrador): `New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.claude\skills\codigo-asistido" -Target "<ruta>\codigo-asistido"`
    - Linux o macOS: `ln -s <ruta>/codigo-asistido ~/.claude/skills/codigo-asistido`
@@ -67,22 +67,6 @@ codigo-asistido/
 └── contexto/plantillas/
     └── sistema.md               # plantilla para el contexto de tu sistema
 ```
-
-## Instalación
-1. Cloná el repo:
-   ```
-   git clone https://github.com/<usuario>/codigo-asistido.git
-   ```
-2. Enlazalo como skill global.
-   - Windows (PowerShell como administrador):
-     ```
-     New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.claude\skills\codigo-asistido" -Target "<ruta>\codigo-asistido"
-     ```
-   - Linux o macOS:
-     ```
-     ln -s <ruta>/codigo-asistido ~/.claude/skills/codigo-asistido
-     ```
-3. En Claude Code escribí `/codigo-asistido` o pedí "guiame en esta tarea".
 
 ## Contexto de tu sistema
 La skill trae solo **plantillas**. El contexto real de tu empresa (arquitectura, ramas, ambientes, personas) va en un **repo privado** del equipo, nunca en este repo público.
